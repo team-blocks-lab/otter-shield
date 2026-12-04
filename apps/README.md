@@ -4,13 +4,13 @@
 
 | 앱 | 직접 구현한 범위 | 확인한 결과 |
 |---|---|---|
-| [OTTer Store](m5-store/README.md) | 회원 세션, 굿즈 조회, 장바구니, 모의 주문, AWS 배포 | 공개 도메인에서 주문 완료, PR 머지 후 자동 배포 |
+| [OTTer Store](m5-store/README.md) | 회원 세션, 굿즈 조회, 장바구니, 모의 주문, AWS 배포 | 배포 당시 공개 HTTPS에서 모의 주문 완료 및 EKS 롤아웃 확인 |
 | [OTTer Inside](m1-intranet/README.md) | 직원 로그인, 게시글 CRUD, 사진 첨부 | 개발 PC에서 API·화면 검증 |
 | [OTTer OTT](m3-ott/README.md) | 회원 세션, 영상 탐색·재생 권한, 한·영 자막 표시 | OTT 배포 화면에서 영상 재생과 두 자막 트랙 표시 확인 |
 
 ## OTTer Store
 
-[공개 서비스](https://otterflow2026.store/) · [실행 및 배포 구성](m5-store/README.md)
+[실행 및 배포 구성](m5-store/README.md) · [자동 배포 워크플로](../.github/workflows/store-ecr.yml)
 
 ![OTTer Store 공개 상품 목록](docs/portfolio/store-home.jpg)
 
@@ -52,7 +52,7 @@
 
 - 회원가입·세션 인증, 공개 영상 조회, 로그인 회원의 영상 재생
 - [상세 화면](docs/portfolio/ott-detail.jpg) · [한국어 자막 재생](docs/portfolio/ott-ko.jpg) · [영어 자막 재생](docs/portfolio/ott-en.jpg)
-- 배포 화면은 영상과 자막 표시의 증거. 자막 생성 파이프라인은 [별도 실행 문서](m3-ott/ai-service/README.md) 참고.
+- 배포 화면에서 영상 재생과 샘플 VTT 자막 표시를 확인했습니다. Python·Gemini로 자막을 생성하는 작업은 [별도 스크립트와 실행 기록](m3-ott/ai-service/README.md)에서 확인할 수 있습니다.
 
 ### 검증 자료
 
