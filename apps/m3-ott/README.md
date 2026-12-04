@@ -69,6 +69,6 @@
 | 개발 연결 | React Vite 5174/5175 → `/api` 프록시 → Spring Boot 8081 |
 | 서버 연결 | 웹 HTTPS → M3 API → DB 3306 |
 | 영상 | M5가 S3 업로드·CloudFront CDN 제공 · 원본 MP4는 Git에 없음 |
-| AI | FastAPI·STT/LLM 개발 예정 · 현재 한/영 자막은 샘플 VTT |
+| 자막 | 플레이어에서 샘플 한·영 VTT 재생 확인. [Python·Gemini 자막 생성 스크립트](ai-service/README.md)는 별도 실행. |
 
 [앱 소개](../README.md) · [프론트](frontend/README.md) · [백엔드](backend/README.md) · [검증 캡처](docs/evidence/README.md) · [ERD](../../design/erd/ott/README.md)
